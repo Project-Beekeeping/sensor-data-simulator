@@ -1,8 +1,16 @@
+import utils.net
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 import os
 import random
 import time
+from dotenv import load_dotenv
 
 import requests
+
+load_dotenv()
 
 API_URL = os.getenv(
     "API_URL",
